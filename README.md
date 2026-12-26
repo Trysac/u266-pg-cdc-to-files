@@ -5,6 +5,8 @@ wal2json format-version 2 into rotating per-table JSONL files. Only committed
 transactions are written, and an atomic LSN checkpoint allows exactly-once
 resume after a crash.
 
+It does not connect to PostgreSQL: you write the `ChangeSource` that reads your replication slot.
+
 ## Usage
 
 ```python
