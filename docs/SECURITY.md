@@ -5,7 +5,7 @@
 `trysac-pg-cdc-to-files` is a pure library without I/O. The main risks are:
 
 - **Supply chain**: a compromised dependency or CI action. Mitigation: no runtime dependencies,
-  Dependabot weekly updates, actions pinned to major versions, minimal workflow permissions.
+  actions pinned to major versions, minimal workflow permissions.
 - **Leaked secrets**: tokens committed by mistake. Mitigation: `gitleaks` runs in the local gates
   and in CI; `.env` files are git-ignored.
 - **Insecure code**: shell injection, weak hashes, unsafe deserialization. Mitigation: Ruff's
